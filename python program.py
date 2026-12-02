@@ -9,7 +9,7 @@ total = int(input("Enter total marks: "))
 
 percentage = (marks / total) * 100
 
-print("Percentage:", format(percentage, ".2f"))
+print("Percentage:", percentage)
 
 //Output
 
