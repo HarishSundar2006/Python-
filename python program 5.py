@@ -84,4 +84,36 @@ else:
     print("FAIL")
 
 
+
+4.
+Problem Statement
+An electricity board calculates the electricity bill based on the number of units consumed by a customer.
+
+The billing rates are given below:
+
+First 100 units: ₹2 per unit.
+101–200 units: ₹3 per unit.
+201–300 units: ₹5 per unit.
+Above 300 units: ₹7 per unit
+
+Input
+250
+
+Output
+Electricity Bill: Rs.750
+
+
+units=int(input())
+if units <= 100:
+  total_bill=units*2
+elif(101 <=units<= 200):
+  total_bill=(100*2)+(units-100)*3
+elif(201<= units<= 300):
+  total_bill=(100*2)+(100*3)+(units-200)*5
+else:
+  total_bill=(100*2)+(100*3)+(100*5)+(units-300)*7
+print(f"Electricity Bill: Rs. {total_bill}")
+
+
+
     
