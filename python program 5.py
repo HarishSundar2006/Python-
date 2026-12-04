@@ -247,4 +247,43 @@ Output
 Attendance Percentage: 96.00%
 Excellent Attendance
 
+
+
+9.
+Problem Statement
+A bank provides different annual interest rates based on the deposit amount.
+
+The interest rates are given below:
+
+Above ₹5,00,000: 8% interest.
+₹2,00,000–₹5,00,000: 6% interest.
+₹50,000–₹1,99,999: 4% interest.
+Below ₹50,000: 2% interest.
+Write a Python program to calculate the annual interest and maturity amount based on the deposit amount.
+
+PYTHON CODE:
+
+deposit_amount = float(input())
+if deposit_amount > 500000:
+    rate = 8
+elif deposit_amount >= 200000:
+    rate = 6
+elif deposit_amount >= 50000:
+    rate = 4
+else:
+    rate = 2
+annual_interest = (deposit_amount * rate) / 100
+maturity_amount = deposit_amount + annual_interest
+print(f"Annual Interest: Rs. {annual_interest:.2f}")
+print(f"Maturity Amount: Rs. {maturity_amount:.2f}")
+
+
+Input
+600000
+
+
+Output
+Annual Interest: Rs. 48000.00
+Maturity Amount: Rs. 648000.00
+
     
