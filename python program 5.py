@@ -212,4 +212,42 @@ green
 Output
 Invalid signal
 
+
+8.
+
+Problem Statement
+A company determines an employee's attendance status based on the percentage of attendance.
+
+The attendance categories are given below:
+
+95%–100%: Excellent Attendance.
+85%–94%: Good Attendance.
+75%–84%: Eligible for Examination.
+Below 75%: Not Eligible.
+Write a Python program to calculate the attendance percentage and display the corresponding attendance status.
+
+
+workday=int(input())
+present=int(input())
+days=(present/workday)*100
+print(f"Attendance Percentage: {days:.2f}%")
+if days>=95 and days<=100:
+  print("Excellent Attendance")
+elif days>=85 and days<=94:
+  print("Good Attendance")
+elif days>=75 and days<=84:
+  print("Eligible for Examination")
+else:
+  print("Not Eligible")
+
+
+Input
+100
+96
+
+
+Output
+Attendance Percentage: 96.00%
+Excellent Attendance
+
     
