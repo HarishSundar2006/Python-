@@ -21,10 +21,9 @@ Output
 5
 
 
-
 2.
 
-1. Online Shopping Discount System
+ Online Shopping Discount System
 An online shopping application calculates discounts based on the customer's purchase amount. If the purchase amount is above ₹10,000, the customer receives a 20% discount. If it is between ₹5,000 and ₹10,000, the discount is 10%. If it is between ₹2,000 and ₹5,000, the discount is 5%. Otherwise, no discount is provided.
 Write a program to calculate the discount amount and final bill.
 
@@ -44,8 +43,6 @@ elif amount >=2000 and amount <=5000:
     print("The Total amount of the purchase bill is :Rs",tot)
 else:
     print("No Discount,The Total amount of the purchase bill is :Rs",amount)
-
-OUTPUT/INPUT:
 
 
 
