@@ -182,5 +182,34 @@ Output
 Leap Year
 
 
+7.
+Problem Statement
+A traffic management system receives a signal color as input and displays the appropriate instruction to the vehicles.
+
+The traffic signal instructions are given below:
+
+Red: Vehicles must stop.
+Yellow: Vehicles must get ready.
+Green: Vehicles can move.
+Any other input: Invalid signal.
+Write a Python program to display the appropriate instruction based on the given traffic signal color.
+
+
+signal=input()
+if signal=="Red":
+  print("Stop")
+elif signal=="Yellow":
+  print("Get Ready")
+elif signal=="Green":
+  print("Go")
+else:
+  print("Invalid signal")
+
+
+Input
+green
+
+Output
+Invalid signal
 
     
