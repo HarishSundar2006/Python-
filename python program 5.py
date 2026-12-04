@@ -116,4 +116,71 @@ print(f"Electricity Bill: Rs. {total_bill}")
 
 
 
+5.
+
+A cinema provides ticket discounts based on the customer's age.
+
+The discount percentages are given below:
+
+Below 12 years: 50% discount.
+12–25 years: 20% discount.
+26–59 years: No discount.
+60 years and above: 30% discount.
+Write a Python program to calculate the discount amount and final ticket price based on the customer's age and ticket cost.
+
+
+
+PYTHON CODE:
+
+age=int(input())
+tic_cost=int(input())
+if age<12:
+  dis=tic_cost*0.50
+elif age >=12 and age<=25:
+  dis=tic_cost*0.2
+elif age>=26 and age<=59:
+  dis=0
+else:
+  dis=tic_cost*0.3
+print(f"Discount: Rs. {dis:.1f}")
+cost=tic_cost-dis
+print(f"Final Ticket Price: Rs. {cost:.1f}")
+
+
+
+Input
+30
+600
+
+Output
+
+Discount: Rs. 0.0
+Final Ticket Price: Rs. 600.0
+
+6.
+Problem Statement
+A calendar application needs to identify whether a given year is a leap year.
+A year is considered a leap year if:
+
+It is divisible by 400, OR
+It is divisible by 4 but not divisible by 100.
+Write a Python program to determine whether the given year is a leap year or not.
+
+PYTHON CODE:
+year=int(input())
+if year>0:
+  if year%400==0 or year%4==0 and year%100!=0:
+    print("Leap Year")
+  else:
+    print("Not a Leap Year")
+
+
+Input
+2024
+
+Output
+Leap Year
+
+
+
     
