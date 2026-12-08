@@ -286,4 +286,188 @@ Output
 Annual Interest: Rs. 48000.00
 Maturity Amount: Rs. 648000.00
 
+
+10.
+
+Problem Statement:
+
+Write a Python program to count the total number of digits in a given integer without converting the number into a string. The program should handle both positive and negative integers.
+
+Input Format:
+
+A single integer N.
+Output Format:
+
+Print the total number of digits in the given integer.
+Do not count the negative sign as a digit.
+
+PYTHON CODE:
+
+a=abs(int(input()))
+
+count=0
+if a==0:
+  print("1")
+else:
+  while a>0:
+    a=a%10
+    count=count+1
+  print(count)
+    
+
+Input :
+90876
+Output :
+5
+
+
+
+11.
+
+Problem Statement:
+
+Given an integer N, write a Python program to calculate the sum of all even digits and the sum of all odd digits separately. Print both sums.
+
+Input Format:
+
+A single integer N.
+Output Format:
+
+Print the sum of even digits.
+Print the sum of odd digits.
+
+
+PYTHON CODE:
+
+num=abs(int(input()))
+evensum=0
+oddsum=0
+while num>0:
+  a=num%10
+  if a%2==0:
+    evensum+=a
+  else :
+    oddsum+=a
+  num=num//10
+print(f"Sum of even digits={evensum}")
+print(f"Sum of odd digits={oddsum}")
+
+
+Input:
+583246
+
+Output:
+Sum of even digits=20
+Sum of odd digits=8
+
+
+12.
+
+Problem Statement:
+
+Given an integer N, write a Python program to find the smallest digit present in the given number.
+Input Format:
+
+A single integer N.
+Output Format:
+
+Print the smallest digit in the given number.
+
+PYTHON CODE:
+
+num=abs(int(input()))
+small=10
+ll=0
+while num>0:
+  digit=num%10
+  if digit<small:
+    small=digit
+  num=num//10
+print(small)
+
+Input:
+583925
+
+Output:
+2
+
+13.
+
+Problem Statement:
+
+Given an integer N, write a Python program to find the second-largest distinct digit in the given number. If the number contains fewer than two distinct digits, print -1.
+
+Input Format:
+
+A single integer N.
+Output Format:
+
+Print the second-largest distinct digit in the given number.
+If a second-largest distinct digit does not exist, print -1.
+
+PYTHON CODE:
+
+num=abs(int(input()))
+maxi=second_large=-1
+if num==0:
+  print("-1")
+else:
+  while num>0:
+    digit=num%10
+    if digit>maxi:
+      second_large=maxi
+      maxi=digit
+    elif digit<maxi and digit>second_large:
+      second_large=digit
+    num=num//10
+  print(second_large)
+
+Input:
+583925
+
+Output:
+8
+
+14.
+
+Problem Statement:
+
+Given an integer N, write a Python program to reverse its digits using a loop. The program should handle both positive and negative integers.
+
+Input Format
+A single integer N.
+
+Output Format
+Print the reversed integer.
+
+Python Code:
+
+num=int(input())
+sign=1
+reverse=0
+if num<0:
+  sign=-1
+num=abs(num)
+while num>0:
+  digit=num%10
+  reverse=reverse*10+digit
+  num=num//10
+print(sign*reverse)
+
+Input:
+12345
+
+Output:
+54321
+
+Input: 
+-1200
+
+Output:
+-21
+
+
+
+  
+
     
