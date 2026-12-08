@@ -467,6 +467,163 @@ Output:
 -21
 
 
+15.
+
+Given a non-negative integer, determine whether it is an Armstrong number. An Armstrong number is equal to the sum of its digits, each raised to the power of the number of digits.
+
+Print Armstrong Number if it is an Armstrong number; otherwise, print Not Armstrong Number.
+
+Sample Input
+
+9474
+Sample Output
+
+Armstrong Number
+
+PYTHON CODE:
+
+a=abs(int(input()))
+temp=a
+wh=temp
+count=0
+digit=0
+rev=0
+while wh>0:
+  wh=wh//10
+  count=count+1
+while a>0:
+  digit=a%10
+  rev=rev+digit**count
+  a=a//10
+if rev==temp:
+  print("Armstrong Number")
+else:
+  print("Not Armstrong Number")
+  
+Input:
+123
+
+
+Output:
+Not Armstrong Number
+
+16.
+
+Given a positive integer N, find how many positive factors (divisors) it has. A factor is a positive integer that divides N exactly, with no remainder. Count N itself and 1 as factors.
+
+Input Format
+A single positive integer N.
+
+Output Format
+Print one integer: the number of positive factors of N.
+
+PYTHON CODE:
+
+num=abs(int(input()))
+digit=0
+count=0
+i=1
+while i<=num:
+  if num%i==0:
+    count=count+1
+  i+=1
+print(count)
+
+Input
+36
+
+Output
+9
+
+17.
+
+Given an integer n, determine whether it is a prime number. A prime number is an integer greater than 1 that has exactly two positive divisors: 1 and itself. Check divisibility using a loop.
+
+Print Prime Number if n is prime; otherwise, print Not Prime Number.
+
+Input Format
+A single integer n.
+
+Output Format
+Print one of the two required messages: Prime Number or Not Prime Number.
+
+PYTHON CODE:
+
+a=int(input())
+count=0
+i=1
+if a>1:
+  while i<=a:
+    if  a%i==0:
+      count=count+1
+    i=i+1
+  if count<=2:
+    print("Prime Number")
+  else:
+    print("Not Prime Number")
+else:
+  print("Not Prime Number")
+
+Input:
+-7
+
+Output:
+Not Prime Number
+
+18.
+Given two positive integers, find and print their Greatest Common Divisor (GCD). The GCD is the largest positive integer that divides both numbers without leaving a remainder.
+
+Input format: One line containing two positive integers A and B, separated by a space.
+
+Output format: Print one integer: the GCD of A and B.
+
+PYTHON CODE:
+
+n1,n2=map(int,input().split())
+gcd=0
+for i in range(1,min(n1,n2)+1):
+  if n1%i==0 and n2%i==0:
+    gcd=i
+print(gcd)
+
+Input:
+7 13
+
+Output:
+1
+
+19.
+Given a non-negative integer, calculate the sum of the factorials of its digits. The factorial of a digit d is the product of all positive integers from 1 to d; by definition, 0! = 1.
+
+For example, for 145, the sum is 1! + 4! + 5! = 1 + 24 + 120 = 145.
+
+Input
+A single non-negative integer N (0 ≤ N ≤ 10^18).
+
+Output
+Print one integer: the sum of the factorials of all digits in N.
+
+PYTHON CODE:
+num=int(input())
+if num==0:
+  print(1)
+else:
+  sum_num=0
+  while num>0:
+    digit=num%10
+    fact=1
+    for i in range(1,digit+1):
+      fact=fact*i
+    sum_num=fact+sum_num
+    num=num//10
+  
+print(sum_num)
+
+Input:
+10
+
+Output:
+2
 
   
 
