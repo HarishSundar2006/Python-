@@ -625,6 +625,35 @@ Input:
 Output:
 2
 
+20.   PALINDROME
+        1
+
+s=input().lower()
+rev=""
+for ch in s:
+  rev=ch+rev
+if rev==s:
+  print("Palindrome")
+else:
+  print("Not a Palindrome")
+
+
+      2
+s=input().lower()
+start=0
+end=len(s)-1
+k=True
+while start<=end:
+  if s[start]!=s[end]:
+    k=False
+    break
+  start=start+1
+  end=end-1
+if k:
+  print("Palindrome")
+else:
+  print("Not a Palindrome")
   
+
 
     
