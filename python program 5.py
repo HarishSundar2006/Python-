@@ -653,7 +653,185 @@ if k:
   print("Palindrome")
 else:
   print("Not a Palindrome")
-  
 
+21.
+Python Quotes
 
+Create and display three strings: one enclosed in single quotes, one in double quotes, and one in triple quotes. The triple-quoted string should contain two lines. No input is required.
+
+Python code:
+
+print('Welcome to Python')
+print("Python Programming")
+print("""Python is easy to learn.""")
+print("""It is a beginner-friendly language.""")
+
+OUTPUT:
+Welcome to Python
+Python Programming
+Python is easy to learn.
+It is a beginner-friendly language.
+
+22.  
+String Length
+
+Problem Statement
     
+Given a string, find its length without using the len() function. Count every character, including spaces and symbols. You may use a loop and a counter.
+
+A minus sign is just another character. For example, the string -123 has length 4.
+
+Input Format
+A single line containing a non-empty string. It may contain spaces, digits, or symbols.
+
+Output Format
+Print one integer: the number of characters in the string.
+
+PYTHON CODE:
+string=input()
+count=0
+for c in string:
+  count+=1
+print(count)
+Input 
+hello
+
+Output 
+5
+
+23.
+String Indexing
+Problem 
+Given a non-empty string, print its first, middle, and last characters in that order. Use indexing to access the characters.
+
+For the middle character, use index length // 2. This selects the right-middle character when the string has an even number of characters.
+
+Input Format
+A single non-empty string containing no spaces.
+
+Output Format
+Print the first, middle, and last characters separated by spaces.
+
+Python code:
+string=input()
+a=len(string)//2
+b=len(string)
+print(string[0],string[a],string[b-1],string[0:a])
+
+Input 
+hello
+
+Output 
+h l o
+
+24.
+String Reverse
+
+Problem Statement
+Given a string, produce the same string with its characters in the opposite order.
+
+Input Format
+A single line containing a non-empty string with no spaces.
+
+Output Format
+Print the string with its characters in the opposite order.
+
+PYTHON CODE:
+string=input()
+print(string[::-1])
+
+Input 
+hello
+
+Output 
+olleh
+
+25.
+Reverse String without using any inbuild concepts
+
+Problem Statement
+Given a string, print its characters in reverse order. For example, hello becomes olleh.
+
+Important: Do not use slicing or any built-in reverse function. You can solve the problem by visiting the characters from the last position to the first and adding each character to the result.
+
+Input Format
+A single string containing English letters and digits, with no spaces.
+
+Output Format
+Print the string in reverse order.
+
+PYTHON CODE:
+string=input()
+s1=len(string)
+for i in range(s1-1,-1,-1):
+  print(string[i],end="")
+  
+Input
+hello
+
+Output
+olleh
+
+26.
+Step Slicing
+
+Problem
+Given a string and a non-zero step value, print the characters selected by moving through the string in steps of that size.
+
+For a positive step, begin at the first character and move toward the end. For a negative step, begin at the last character and move toward the beginning. If the step is greater than the string length, only the starting character is selected.
+
+Input Format
+The first line contains an integer T, the number of test cases.
+Each of the next T lines contains a string S and a non-zero integer K, separated by a space.
+Output Format
+For each test case, print the selected characters on a separate line.
+
+PYTHON CODE:
+a=int(input())
+for i in range(1,a+1):
+  string,num=input().split()
+  num=int(num)
+  print(string[::num])
+
+Input 
+3
+python 1
+notebook -3
+cat 5
+
+Output 
+python
+kbo
+c
+
+27.
+Vowels and Consonants count
+
+Problem Statement
+Given a line of text, count how many English vowels and consonants it contains. Treat uppercase and lowercase letters the same. The vowels are a, e, i, o, u; every other English letter is a consonant. Ignore spaces, digits, and punctuation.
+
+Input Format
+A single line containing text.
+
+Output Format
+Print two integers sepa
+
+PYTHON CODE:
+a=input()
+a=a.lower()
+a1=len(a)
+count=0
+c=0
+for i in range(0,a1):
+  if a[i]=='a' or a[i]=='e'or a[i]=='i'or a[i]=='o' or a[i]=='u':
+    count=count+1
+  else:
+    if a[i].isalpha():
+      c=c+1
+print(count,c)    
+
+Input
+AEIOU 123
+
+Output
+5 0
