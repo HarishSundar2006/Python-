@@ -987,4 +987,113 @@ band
 Output 
 NO
 
+33.
+String Equality
+
+Problem Statement
+Given two strings, determine whether they are exactly equal. The comparison is case-sensitive: strings are equal only if they have the same length and the same character at every position.
+
+Input Format
+The input consists of two lines. Each line contains one string.
+
+Output Format
+Print Equal if the strings are equal; otherwise, print Not Equal.
+
+PYTHON CODE:
+a1=input()
+a2=input()
+if a1==a2:
+  print("Equal")
+else:
+  print("Not Equal")
+    
+Input:
+Hello
+hello
+
+Output: 
+Not Equal
+
+34.
+ASCII Converter
+
+Problem Statement
+Given several test cases, convert strings into their ASCII values or convert ASCII values back into characters. Use the equivalent of ord() to find a character’s ASCII value and chr() to convert an ASCII value into a character.
+
+Each test case has one of two operations:
+
+ENCODE: Print the ASCII value of each character in the given string, separated by spaces.
+DECODE: Convert the given ASCII values into characters and print the resulting string.
+Input Format
+The first line contains an integer T, the number of test cases. Each test case consists of two lines:
+
+An operation: ENCODE or DECODE.
+For ENCODE, a string. For DECODE, space-separated ASCII values.
+Output Format
+Print one result per test case on its own line. For ENCODE, print space-separated ASCII values. For DECODE, print the resulting string.
+
+PYTHON CODE:
+num=int(input())
+for i in range(1,num+1):
+  operation=input()
+  if operation=="ENCODE":
+    string=input()
+    for k in string:
+      print(ord(k),end=" ")
+  else:
+    asciii=list(map(int,input().split()))
+    for j in asciii:
+      print(chr(j),end="")
+  print()
+
+INPUT:
+5
+ENCODE
+Hello
+DECODE
+65 66 67
+ENCODE
+A z!
+DECODE
+32 48 126
+ENCODE
+Python
+
+OUTPUT:
+72 101 108 108 111
+ABC
+65 32 122 33
+ 0~
+80 121 116 104 111 110
+
+35.
+Trim Spaces
+
+Problem statement
+Given one line of text, remove all ordinary space characters ( ) from the beginning and end of the line. Do not remove or change spaces between words. Do not use strip() or equivalent trimming functions.
+
+Input format
+One line of text. It may contain spaces at the beginning or end.
+
+Output format
+Print the line after removing its leading and trailing spaces. If the line contains only spaces, print an empty line.
+
+PYTHON CODE:
+s = input()
+start = 0
+end = len(s) - 1
+while start < len(s) and s[start] == ' ':
+    start += 1
+while end >= start and s[end] == ' ':
+    end -= 1
+result = ""
+for i in range(start, end + 1):
+    result += s[i]
+print(result)
+INPUT:
+     hello world     
+
+OUTPUT:
+hello world
+
 
