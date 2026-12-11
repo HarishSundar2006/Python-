@@ -835,3 +835,156 @@ AEIOU 123
 
 Output
 5 0
+
+28.
+Character Counter
+
+Problem Statement
+Given a line of text, count its uppercase letters, lowercase letters, digits, and special characters.
+
+A special character is any character that is not an English letter or a digit. Spaces count as special characters.
+
+Input Format
+A single line containing the string to analyze. The line may contain spaces.
+
+Output Format
+Print four integers, each on a separate line, in this order:
+
+Uppercase letters
+Lowercase letters
+Digits
+Special characters
+
+PYTHON CODE:
+a=input()
+a1=len(a)
+count=0
+c=0
+s=0
+h=0
+for i in range(0,a1) :
+  if a[i].isupper() :
+    count=count+1
+  elif a[i].islower() :
+    c=c+1
+  elif a[i].isdigit() :
+    s=s+1
+  else:
+    h=h+1
+    
+print(count)
+print(c)
+print(s)
+print(h)
+
+29.
+Case Converter
+
+Given a line containing English letters and spaces, output the string in uppercase, lowercase, and title case, in that order.
+
+For title case, capitalize the first letter of each space-separated word and make its remaining letters lowercase. Preserve the original spaces between words.
+
+Input: One line containing at least one English letter and zero or more spaces.
+
+Output: Three lines: the uppercase string, the lowercase string, and the title-case string.
+
+PYTHON CODE:
+string=input()
+print(string.upper())
+print(string.lower())
+print(string.title())
+
+Input:
+Hello WORLD
+
+Output:
+HELLO WORLD
+hello world
+Hello World
+
+30.
+Character Replace
+
+Problem Statement
+Given a string and two characters, replace every occurrence of the first character with the second character. Print the resulting string.
+
+Input Format
+Line 1: A string containing only lowercase English letters.
+Line 2: The character to replace.
+Line 3: The replacement character.
+Output Format
+Print the updated string.
+
+PYTHON CODE:
+a=input()
+a1=input()
+a2=input()
+print(a.replace(a1,a2))
+
+Input:
+programming
+g
+x
+
+Output 
+proxramminx
+31.
+Character Count with using inbuild method
+
+Problem Statement
+Given a string and a character, determine how many times that character appears in the string. Count characters by examining the string one character at a time; do not use a built-in count() function. The comparison is case-sensitive.
+
+Input Format
+The first line contains a non-empty string. It may contain spaces.
+The second line contains one non-whitespace character to search for.
+Output Format
+Print one integer: the number of times the given character appears in the string.
+
+PYTHON CODE:
+a=input()
+char=input()
+count=0
+for i in range (0,len(a)):
+  if a[i]==char:
+    count=count+1
+print(count)
+
+Input 
+hello world
+l
+
+Output 
+3
+
+32.Substring Search
+
+Problem Statement
+Given two non-empty strings, text and pattern, determine whether pattern appears as a consecutive sequence of characters in text. Do not use the in operator or a built-in substring search function.
+
+Input Format
+The first line contains the string text.
+The second line contains the string pattern.
+
+Output Format
+Print YES if pattern appears in text; otherwise, print NO.
+
+PYTHON CODE:
+text=input()
+pattern=input()
+found=False
+for index in range(len(text)-len(pattern)+1):
+  if text[index:index+len(pattern)]==pattern:
+    found=True
+    break
+if found:
+  print("YES")
+else:
+  print("NO")
+Input 
+banana
+band
+
+Output 
+NO
+
+
